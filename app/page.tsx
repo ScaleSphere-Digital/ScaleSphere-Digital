@@ -4,7 +4,6 @@ import Marquee from "@/components/ui/Marquee";
 import HowItWorks from "@/components/sections/HowItWorks";
 import ServicesSection from "@/components/sections/Services";
 import Testimonials from "@/components/sections/Testimonials";
-import StatsBar from "@/components/sections/Stats";
 import CTASection from "@/components/sections/CTA";
 
 export const metadata: Metadata = {
@@ -30,7 +29,6 @@ export default function HomePage() {
       </div>
       <HowItWorks />
       <ServicesSection />
-      <StatsBar />
       <Testimonials />
       <CTASection />
     </>

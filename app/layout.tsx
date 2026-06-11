@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import CustomCursor from "@/components/decorative/CustomCursor";
+import AuthSessionProvider from "@/components/providers/SessionProvider";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -42,10 +43,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={poppins.variable}>
       <body className="font-sans antialiased bg-navy text-white">
-        <CustomCursor />
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <AuthSessionProvider>
+          <CustomCursor />
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+        </AuthSessionProvider>
       </body>
     </html>
   );

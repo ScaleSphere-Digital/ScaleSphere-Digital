@@ -4,10 +4,10 @@ import { motion, useInView } from "framer-motion";
 import Section from "@/components/layout/Section";
 
 const stats = [
-  { value: 50, suffix: "+", label: "Clients Helped" },
-  { value: 200, suffix: "+", label: "Projects Delivered" },
-  { value: 98, suffix: "%", label: "Retention Rate" },
-  { value: 5, suffix: "★", label: "Average Rating" },
+  { value: 0, suffix: "+", label: "Clients Helped" },
+  { value: 0, suffix: "+", label: "Projects Delivered" },
+  { value: 0, suffix: "%", label: "Retention Rate" },
+  { value: 0, suffix: "★", label: "Average Rating" },
 ];
 
 function Counter({ value, suffix }: { value: number; suffix: string }) {

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, Phone, MapPin, CheckCircle2, ExternalLink } from "lucide-react";
+import { Mail, MapPin, CheckCircle2, ExternalLink } from "lucide-react";
 import Section from "@/components/layout/Section";
 import GridBackground from "@/components/decorative/GridBackground";
 import Button from "@/components/ui/Button";
@@ -58,8 +58,7 @@ export default function ContactPage() {
 
             <motion.div variants={fadeUp} className="space-y-4 mb-8">
               {[
-                { icon: Mail, label: "hello@scalesphere.co.uk", href: "mailto:hello@scalesphere.co.uk" },
-                { icon: Phone, label: "+44 (0)20 7123 4567", href: "tel:+442071234567" },
+                { icon: Mail, label: "ScaleSphere.d@gmail.com", href: "mailto:ScaleSphere.d@gmail.com" },
                 { icon: MapPin, label: "London, United Kingdom", href: null },
               ].map((item) => {
                 const Icon = item.icon;
@@ -79,9 +78,11 @@ export default function ContactPage() {
             </motion.div>
 
             <motion.div variants={fadeUp} className="flex gap-3">
-              {["LinkedIn", "Instagram", "X / Twitter"].map((label) => (
-                <a key={label} href="#" className="px-3 py-2 rounded-lg glass flex items-center justify-center text-blue-grey hover:text-teal hover:border-teal/30 transition-colors text-xs font-semibold gap-1">
-                  {label} <ExternalLink size={10} />
+              {[
+                { label: "LinkedIn", href: "https://www.linkedin.com/in/scalesphere-digital/" },
+              ].map((s) => (
+                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="px-3 py-2 rounded-lg glass flex items-center justify-center text-blue-grey hover:text-teal hover:border-teal/30 transition-colors text-xs font-semibold gap-1">
+                  {s.label} <ExternalLink size={10} />
                 </a>
               ))}
             </motion.div>

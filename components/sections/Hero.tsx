@@ -77,20 +77,6 @@ export default function Hero() {
             </Link>
           </motion.div>
 
-          {/* Trust bar */}
-          <motion.div variants={fadeUp} className="flex flex-wrap items-center gap-6 pt-4">
-            {[
-              { value: "50+", label: "Clients" },
-              { value: "200+", label: "Projects" },
-              { value: "98%", label: "Retention" },
-              { value: "5★", label: "Rating" },
-            ].map((stat) => (
-              <div key={stat.label} className="text-center">
-                <div className="text-teal font-black text-xl">{stat.value}</div>
-                <div className="text-blue-grey text-xs">{stat.label}</div>
-              </div>
-            ))}
-          </motion.div>
         </motion.div>
 
         {/* Right: Globe */}

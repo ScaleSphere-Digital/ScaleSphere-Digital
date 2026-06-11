@@ -2,7 +2,6 @@
 import { motion } from "framer-motion";
 import { CheckCircle2, Users, Briefcase, TrendingUp, Star } from "lucide-react";
 import Section from "@/components/layout/Section";
-import StatsBar from "@/components/sections/Stats";
 import CTASection from "@/components/sections/CTA";
 import GridBackground from "@/components/decorative/GridBackground";
 import { fadeUp, staggerContainer, scaleIn } from "@/lib/variants";
@@ -36,10 +35,9 @@ const whyUs = [
 ];
 
 const team = [
-  { name: "Alex Carter", role: "Founder & Strategy Director", bio: "10+ years building digital strategies for SMBs across the UK. Passionate about levelling the playing field for small businesses." },
-  { name: "Priya Sharma", role: "Head of Web Development", bio: "Full-stack developer specialising in high-performance Next.js applications and conversion-optimised landing pages." },
-  { name: "Marcus Williams", role: "SEO & Content Lead", bio: "Former agency lead with a track record of ranking competitive terms for local and national businesses." },
-  { name: "Olivia Chen", role: "Cyber Security Consultant", bio: "Certified ethical hacker and security architect. Passionate about making enterprise-grade protection accessible to SMBs." },
+  { name: "Peter Omowole", role: "Founder", bio: "" },
+  { name: "Mohammad Islam", role: "Founder", bio: "" },
+  { name: "Adetunji Dada", role: "Founder", bio: "" },
 ];
 
 export default function AboutPage() {
@@ -91,7 +89,6 @@ export default function AboutPage() {
             <p className="text-white text-xl md:text-2xl font-medium leading-relaxed">
               "Every small business deserves a powerful digital presence. We exist to make that a reality — with honest advice, transparent pricing, and strategies that actually move the needle."
             </p>
-            <p className="text-teal font-semibold mt-4">— Alex Carter, Founder</p>
           </motion.div>
         </div>
       </Section>
@@ -155,11 +152,11 @@ export default function AboutPage() {
               The Team
             </motion.span>
             <motion.h2 variants={fadeUp} className="text-white font-bold text-3xl md:text-4xl mt-3">
-              The People Behind Your Growth
+              The Founders
             </motion.h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
             {team.map((member, i) => (
               <motion.div
                 key={member.name}
@@ -178,8 +175,7 @@ export default function AboutPage() {
                 </div>
                 <div className="p-5">
                   <h3 className="text-white font-bold">{member.name}</h3>
-                  <p className="text-teal text-xs font-semibold tracking-wide mb-3">{member.role}</p>
-                  <p className="text-blue-grey text-xs leading-relaxed">{member.bio}</p>
+                  <p className="text-teal text-xs font-semibold tracking-wide">{member.role}</p>
                 </div>
               </motion.div>
             ))}
@@ -187,7 +183,6 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <StatsBar />
       <CTASection />
     </>
   );

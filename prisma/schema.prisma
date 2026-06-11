@@ -1,0 +1,69 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      String   @default("admin")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model NewsPost {
+  id        String   @id @default(cuid())
+  title     String
+  slug      String   @unique
+  excerpt   String
+  content   String
+  category  String
+  published Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Client {
+  id        String   @id @default(cuid())
+  name      String
+  company   String
+  email     String
+  phone     String?
+  service   String
+  status    String   @default("active")
+  notes     String?
+  joinedAt  DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Package {
+  id           String   @id @default(cuid())
+  name         String   @unique
+  monthlyPrice Float
+  annualPrice  Float
+  description  String
+  features     String
+  popular      Boolean  @default(false)
+  accent       String   @default("teal")
+  updatedAt    DateTime @updatedAt @default(now())
+}
+
+model Portfolio {
+  id        String   @id @default(cuid())
+  title     String
+  client    String
+  category  String
+  challenge String
+  solution  String
+  results   String
+  tags      String
+  published Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

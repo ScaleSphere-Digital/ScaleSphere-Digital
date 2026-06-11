@@ -66,8 +66,37 @@ export default function PricingPage() {
             <h2 className="text-white font-bold text-xl">Monthly Retainer Comparison</h2>
             <div className="flex items-center gap-3">
               <span className={`text-sm ${!annual ? "text-white" : "text-blue-grey"}`}>Monthly</span>
-              <button onClick={() => setAnnual(!annual)} className={`relative w-11 h-6 rounded-full transition-colors ${annual ? "bg-teal" : "bg-white/10"}`}>
-                <span className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-transform ${annual ? "translate-x-6" : "translate-x-1"}`} />
+              <button
+                onClick={() => setAnnual(!annual)}
+                role="switch"
+                aria-checked={annual}
+                style={{
+                  position: "relative",
+                  width: 48,
+                  height: 26,
+                  borderRadius: 999,
+                  backgroundColor: annual ? "#1ecfc4" : "rgba(255,255,255,0.1)",
+                  transition: "background-color 0.3s ease",
+                  cursor: "pointer",
+                  border: "none",
+                  outline: "none",
+                  flexShrink: 0,
+                }}
+              >
+                <span
+                  style={{
+                    position: "absolute",
+                    top: 4,
+                    left: 4,
+                    width: 18,
+                    height: 18,
+                    borderRadius: "50%",
+                    backgroundColor: "#ffffff",
+                    transform: annual ? "translateX(22px)" : "translateX(0px)",
+                    transition: "transform 0.3s ease",
+                    display: "block",
+                  }}
+                />
               </button>
               <span className={`text-sm ${annual ? "text-white" : "text-blue-grey"}`}>Annual</span>
             </div>

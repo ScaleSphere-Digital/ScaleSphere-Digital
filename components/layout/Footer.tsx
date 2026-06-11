@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ExternalLink, Mail, Phone, MapPin } from "lucide-react";
+import { ExternalLink, Mail, MapPin } from "lucide-react";
 
 const services = [
   { label: "Web Design", href: "/services/web-design" },
@@ -89,22 +89,13 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Mail size={16} className="text-teal mt-0.5 flex-shrink-0" />
                 <a
-                  href="mailto:hello@scalesphere.co.uk"
+                  href="mailto:ScaleSphere.d@gmail.com"
                   className="text-blue-grey hover:text-teal text-sm transition-colors"
                 >
-                  hello@scalesphere.co.uk
+                  ScaleSphere.d@gmail.com
                 </a>
               </li>
-              <li className="flex items-start gap-3">
-                <Phone size={16} className="text-teal mt-0.5 flex-shrink-0" />
-                <a
-                  href="tel:+442071234567"
-                  className="text-blue-grey hover:text-teal text-sm transition-colors"
-                >
-                  +44 (0)20 7123 4567
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
+<li className="flex items-start gap-3">
                 <MapPin size={16} className="text-teal mt-0.5 flex-shrink-0" />
                 <span className="text-blue-grey text-sm">London, United Kingdom</span>
               </li>
@@ -119,9 +110,7 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-4">
             {[
-              { label: "LinkedIn", href: "https://linkedin.com" },
-              { label: "Instagram", href: "https://instagram.com" },
-              { label: "X / Twitter", href: "https://twitter.com" },
+              { label: "LinkedIn", href: "https://www.linkedin.com/in/scalesphere-digital/" },
             ].map((s) => (
               <a
                 key={s.label}
